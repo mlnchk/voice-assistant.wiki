@@ -1,1 +1,5 @@
-Welcome to the voice-assistant wiki!
+# Руководство по использованию Voice-Assistant
+1. Установка
+2. Настройка
+3. Запись
+4. Обработка
